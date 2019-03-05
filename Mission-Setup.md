@@ -31,15 +31,15 @@ class CAU_xChat_fnc_radioChannelCustom {allowedTargets=2;};
 
 ### Additional Setup (Script version only)
 1. Download the script version of this mod from the [releases](https://github.com/ConnorAU/A3ExtendedChat/releases) page
-2. Drag and drop the `ExtendedChat` folder into your mission root
+2. Drag and drop the `cau` folder into your mission root
 3. Open your `description.ext`
 4. Add the following line inside class `CfgFunctions`
 ```cpp
-#include "ExtendedChat\CfgFunctions.cpp"
+#include "cau\extendedchat\CfgFunctions.cpp"
 ```
 5. Add the following line inside class `RscTitles`
 ```cpp
-#include "ExtendedChat\RscTitles.cpp"
+#include "cau\extendedchat\RscTitles.cpp"
 ```
 6. Merge the `stringtable.xml` from the script release with your mission `stringtable.xml`, ensuring the `CAU_xChat` package is inside the `<Project></Project>` tags
 

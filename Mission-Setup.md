@@ -42,5 +42,7 @@ class CAU_xChat_fnc_radioChannelCustom {allowedTargets=2;};
 #include "cau\extendedchat\RscTitles.cpp"
 ```
 6. Merge the `stringtable.xml` from the script release with your mission `stringtable.xml`, ensuring the `CAU_xChat` package is inside the `<Project></Project>` tags
+7. Install dependencies: https://github.com/ConnorAU/A3UserInputMenus/wiki/Mission-Setup  
+
 
 An example `description.ext` can be found inside the script release files if you are confused by any of the instructions above.

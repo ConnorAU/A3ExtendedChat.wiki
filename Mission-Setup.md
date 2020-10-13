@@ -24,7 +24,6 @@ CAU_xChat_MOTD[]={
 ```
 2. If using function whitelisting in `CfgRemoteExec`, add the following lines
 ```cpp
-class CAU_xChat_fnc_sendMessage {allowedTargets=0;};
 class CAU_xChat_fnc_log {allowedTargets=2;};
 class CAU_xChat_fnc_radioChannelCustom {allowedTargets=2;};
 ```

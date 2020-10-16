@@ -1,6 +1,9 @@
 ### [CAU_xChat_fnc_radioChannelCustom](https://github.com/ConnorAU/A3ExtendedChat/blob/master/addon/functions/fn_radioChannelCustom.sqf)
 ![Server Execution Only](https://community.bistudio.com/wikidata/images/9/9f/Exec_Server.gif) ![Arguments: Global](https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif) ![Effect: Global](https://community.bistudio.com/wikidata/images/f/f7/effects_global.gif)  
 
+#### **Warning**:
+This function is deprecated as of A3 1.99+ and only exists to maintain backwards compatibility. Please use the native radioChannel sqf commands.
+
 #### Definition: 
 Replaces sqf commands for custom radio channels. Must be executed by the server, regardless of the command.
 

@@ -1,4 +1,4 @@
-### `CAU_xChat_message_feed_shown`: Bool
+### `CAU_xChat_messageFeedShown`: Bool
 
 #### Definition: 
 Replaces [showChat](https://community.bistudio.com/wiki/showChat) & [shownChat](https://community.bistudio.com/wiki/shownChat) sqf command functionality
@@ -6,8 +6,8 @@ Replaces [showChat](https://community.bistudio.com/wiki/showChat) & [shownChat](
 #### Example:
 ```sqf
 // if chat is visible
-if CAU_xChat_message_feed_shown then {
+if CAU_xChat_messageFeedShown then {
     // hide chat
-    CAU_xChat_message_feed_shown = false;
+    CAU_xChat_messageFeedShown = false;
 };
 ```

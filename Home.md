@@ -12,4 +12,4 @@ Some sqf commands have no effect when this mod is enabled. New functions and var
 * [CAU_xChat_fnc_emoji](https://github.com/ConnorAU/A3ExtendedChat/wiki/CAU_xChat_fnc_emoji)
 * [CAU_xChat_fnc_radioChannelCustom](https://github.com/ConnorAU/A3ExtendedChat/wiki/CAU_xChat_fnc_radioChannelCustom)
 * [CAU_xChat_fnc_sendMessage](https://github.com/ConnorAU/A3ExtendedChat/wiki/CAU_xChat_fnc_sendMessage)
-* [CAU_xChat_message_feed_shown](https://github.com/ConnorAU/A3ExtendedChat/wiki/CAU_xChat_message_feed_shown)
+* [CAU_xChat_messageFeedShown](https://github.com/ConnorAU/A3ExtendedChat/wiki/CAU_xChat_messageFeedShown)

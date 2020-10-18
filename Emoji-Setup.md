@@ -12,4 +12,4 @@ class unique_emoji_class {
 };
 ```
 
-An example emoji pack is available on the [releases](https://github.com/ConnorAU/A3ExtendedChat/releases) page, containing 52 popular "Twemoji" emojis. Simply add the client files into the ExtendedChat mod folder.
+An example emoji pack is available in the [release](https://github.com/ConnorAU/A3ExtendedChat/releases) files, containing 52 popular "Twemoji" emojis.

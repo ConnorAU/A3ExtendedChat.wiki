@@ -8,12 +8,12 @@ Contains all code required for the emoji system to work.
 	Supported Commands:
 	- `getList`  
 		Argument: Bool - `true` return all emojis, `false` return only those where the condition passes  
-		Return: Array of Arrays - `[displayName,icon,keyword,shortcut,isMissionEmoji,condition]`  
+		Return: Array of Arrays - `[displayName,icon,[keywords],[shortcuts],isMissionEmoji,condition]` 
 	- `getItem`  
 		Arguments:  
 			1 : String - emoji keyword  
 			2 : Bool - `true` ignore condition, `false` return only if the condition passes  
-		Return: Array - `[displayName,icon,keyword,shortcut,isMissionEmoji,condition]` 
+		Return: Array - `[displayName,icon,[keywords],[shortcuts],isMissionEmoji,condition]` 
 	- `getImage`  
 		Argument: String - Emoji keyword (without surrounding : characters)  
 		Return: String - Returns the emoji image path string wrapped with &lt;img&gt; tags   
@@ -24,19 +24,19 @@ Contains all code required for the emoji system to work.
 #### Example 1:
 ```sqf
 ["getList",false] call CAU_xChat_fnc_emoji;
-// [["Angry","cau\extendedchat\emojipack\twemoji\images\angry.paa","angry",">:(",true,"true"],...]
+// [["Angry Face","cau\extendedchat\emojipack\twemoji\popular\data\angry.paa",["angry"],[">:(",">:-("],false,"true"],...]
 ```
 
 #### Example 2:
 ```sqf
 ["getItem",["+1",true]] call CAU_xChat_fnc_emoji;
-// ["Thumb Up","cau\extendedchat\emojipack\twemoji\images\thumb_up.paa","+1",""]
+// ["Thumbs Up Sign","cau\extendedchat\emojipack\twemoji\popular\data\+1.paa",["+1","thumbsup"],[],false,"true"]
 ```
 
 #### Example 3:
 ```sqf
 ["getImage","clap"] call CAU_xChat_fnc_emoji; 
-// "<img color='#FFFFFF' image='cau\extendedchat\emojipack\twemoji\images\clap.paa'/>"
+// "<img color='#FFFFFF' image='cau\extendedchat\emojipack\twemoji\popular\data\clap.paa'/>"
 ```
 
 #### Example 4:

@@ -19,12 +19,12 @@ Contains all code required for the role system to work.
 	- `add`  
 		Argument:  
 			0 : NUMBER - Role ID  
-			1 : NUMBER or ARRAY - Owner ID of unit(s) to add to role
+			1 : NUMBER or ARRAY - Owner ID of unit(s) to add to role  
 		Return: BOOL - true if IDs were successfully added  
 	- `remove`  
 		Argument:  
 			0 : NUMBER - Role ID  
-			1 : NUMBER or ARRAY - Owner ID of unit(s) to remove from role
+			1 : NUMBER or ARRAY - Owner ID of unit(s) to remove from role  
 		Return: BOOL - true if IDs were successfully removed  
 	- `getAllRoles`  
 		Argument: NOTHING  

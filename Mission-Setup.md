@@ -23,6 +23,12 @@ CAU_xChat_disconnectMessages = 1; // 0 - disabled, 1 - enabled (default)
 // Toggle "<Name1> was killed by <Name2>" and "<Name> was killed" when a player dies
 CAU_xChat_deathMessages = 1; // 0 - disabled, 1 - enabled (default)
 
+// Enables mentioning groups
+CAU_xChat_mentionGroups = 1; // 0 - disabled, 1 - enabled (groups of player's side, default), 2 - enabled (all groups)
+
+//Enables whisper command. Allows sending private chat messages to other players, groups and roles
+CAU_xChat_whisperCommand = 1; // 0 - disabled, 1 - enabled (default)
+
 // System logs printed to chat when the player loads into the mission
 CAU_xChat_MOTD[]={
 //  {delay before printing,message}

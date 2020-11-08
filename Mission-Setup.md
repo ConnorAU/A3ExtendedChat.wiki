@@ -49,7 +49,11 @@ CAU_xChat_MOTD[]={
 ```cpp
 #include "cau\extendedchat\RscTitles.cpp"
 ```
-6. Merge the `stringtable.xml` from the script release with your mission `stringtable.xml`, ensuring the `CAU_xChat` package is inside the `<Project></Project>` tags
-7. Install User Input Menus dependency: https://github.com/ConnorAU/A3UserInputMenus/wiki/Mission-Setup  
+6. Add the following line inside class `CfgEmoji` (Optional, skip this step if you don't want to use the included emojis)
+```cpp
+#include "cau\extendedchat\emojipack\config.cpp"
+```
+7. Merge the `stringtable.xml` from the script release with your mission `stringtable.xml`, ensuring the `CAU_xChat` package is inside the `<Project></Project>` tags  
+8. Install User Input Menus dependency: https://github.com/ConnorAU/A3UserInputMenus/wiki/Mission-Setup  
 
 An example `description.ext` can be found inside the script release files if you are confused by any of the instructions above.

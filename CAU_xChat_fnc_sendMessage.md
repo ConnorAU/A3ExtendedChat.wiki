@@ -2,7 +2,7 @@
 ![Arguments: Global](https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif) ![Effect: Local](https://community.bistudio.com/wikidata/images/5/52/effects_local.gif)  
 
 #### **Warning**:
-This function is deprecated as of A3 1.99+ and only exists to maintain backwards compatibility. Please use the native chat sqf commands.
+As of A3 1.99+ you can use native chat sqf commands instead of this function if desired.
 
 #### Definition: 
 Replaces sqf commands used for printing messages to chat.  

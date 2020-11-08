@@ -10,8 +10,8 @@ Contains all code required for the role system to work.
 	- `create`  
 		Argument:  
 			0 : STRING - Name of the role  
-			1 : ARRAY or STRING - RGBA color array or hex code  
-			2 : ARRAY - Array of unit owner ids to add to the role on creation  
+			1 : ARRAY or STRING - RGBA color array or hex code (Optional, default: mention color defined in settings)  
+			2 : ARRAY - Array of unit owner ids to add to the role on creation (Optional, default: [])  
 		Return: NUMBER - New role id, -1 if a role with that name already exists  
 	- `delete`  
 		Argument: NUMBER - Role ID  

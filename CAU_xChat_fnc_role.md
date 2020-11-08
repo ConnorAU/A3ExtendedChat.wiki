@@ -1,4 +1,5 @@
-### [CAU_xChat_fnc_role_](https://github.com/ConnorAU/A3ExtendedChat/blob/master/addon/functions/fn_role.sqf)
+### [CAU_xChat_fnc_role](https://github.com/ConnorAU/A3ExtendedChat/blob/master/addon/functions/fn_role.sqf)
+![Arguments: Global](https://community.bistudio.com/wikidata/images/2/25/arguments_global.gif) ![Effect: Global](https://community.bistudio.com/wikidata/images/f/f7/effects_global.gif)
 
 #### Definition: 
 Contains all code required for the role system to work.  
